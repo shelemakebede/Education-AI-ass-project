@@ -1,0 +1,9 @@
+{
+  "name": "EduLift",
+  "short_name": "EduLift",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "icons": []
+}

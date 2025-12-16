@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Env files
+.env
+
+# Build files
+dist/
+build/
+
+# Python
+__pycache__/
+venv/
+
+# OS
+.DS_Store
